@@ -15,6 +15,8 @@ public class LandingPage extends BaseClass {
 
     @FindBy(xpath = "//a[text()='Login']")
     WebElement loginButton;
+    @FindBy(xpath = "//a[text()='Login']")
+    WebElement loginButton1;
     @FindBy(xpath="//button[text()='Sign up']")
     WebElement signupButton;
     @FindBy(xpath = "//button[text()='Tester']")
